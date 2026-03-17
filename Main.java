@@ -6,6 +6,6 @@ public class Main {
         int price = 13_676;
 
         int bonus = price / 20;
-        System.out.println("Начисленый бонус: " + bonus );
+        System.out.println("Начисленые бонусы: " + bonus );
         }
 }
